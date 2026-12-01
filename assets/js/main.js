@@ -48,9 +48,9 @@ var AMAZON = {
     paperback: "",
     kindle:    "https://www.amazon.com/dp/B0HSR815GZ"
   },
-  "paradise-lost": {             /* Paradise Lost, Book I: Exam Edition (not on Amazon yet) */
+  "paradise-lost": {             /* Paradise Lost, Book I: Exam Edition */
     paperback: "",
-    kindle:    ""
+    kindle:    "https://www.amazon.com/dp/B0HFJ5G1WG"
   }
 };
 /* ======================= end of AMAZON LINKS ============================ */
