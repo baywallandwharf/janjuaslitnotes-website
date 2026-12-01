@@ -1317,3 +1317,30 @@ h1 .h1-main{display:block}
   .ftable.cols9{min-width:2040px}
   .ftable.cols9 tbody th{width:7%}
 }
+
+/* ---------- TEN BOOKS (Pride and Prejudice, Book 10; additions only) ---------- */
+/* home hero: ten covers in two rows of five, the even ones set a little lower */
+.hero-books.n10{grid-template-columns:repeat(5,1fr);gap:14px 10px;max-width:600px}
+.hero-books.n10 .hb:nth-child(5n+1) .cover{transform:rotate(-2deg)}
+.hero-books.n10 .hb:nth-child(5n+2) .cover{transform:rotate(1.5deg) translateY(12px)}
+.hero-books.n10 .hb:nth-child(5n+3) .cover{transform:rotate(2deg)}
+.hero-books.n10 .hb:nth-child(5n+4) .cover{transform:rotate(-1.5deg) translateY(12px)}
+.hero-books.n10 .hb:nth-child(5n+5) .cover{transform:rotate(1.5deg)}
+.hero-books.n10 .hb .hb-cap{margin-top:10px;font-size:.46rem;letter-spacing:.04em}
+.hero-books.n10 .hb:nth-child(5n+2) .hb-cap,.hero-books.n10 .hb:nth-child(5n+4) .hb-cap{margin-top:24px}
+.hero-books.n10 .hb:hover .cover{transform:translateY(-6px) rotate(0)}
+@media(min-width:760px){
+  .hero-books.n10 .hb-cap{font-size:.52rem;letter-spacing:.05em}
+}
+/* the comparison table with ten books: the table scrolls */
+.ftable.cols10{min-width:1840px}
+.ftable.cols10 tbody th{width:9%}
+@media(max-width:759px){
+  .ftable.cols10{min-width:2240px}
+  .ftable.cols10 tbody th{width:6.5%}
+}
+/* a novel's chapter page inside a free sample unit (Pride and Prejudice) */
+.su-box.chp .lbl small{font-family:var(--font-ui);font-weight:600;letter-spacing:.08em;margin-left:8px;color:var(--ink-mute)}
+.su-box.chp ul{margin:10px 0 0 1.2em;font-size:.98rem;color:var(--ink)}
+.su-box.chp ul li + li{margin-top:4px}
+.su-box.chp + .playtext{margin-top:24px}
