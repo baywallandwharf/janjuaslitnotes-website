@@ -52,9 +52,9 @@ var AMAZON = {
     paperback: "",
     kindle:    "https://www.amazon.com/dp/B0HFJ5G1WG"
   },
-  "pride-and-prejudice": {       /* Pride and Prejudice: Exam Edition (not on Amazon yet: "Coming soon on Amazon") */
+  "pride-and-prejudice": {       /* Pride and Prejudice: Exam Edition */
     paperback: "",
-    kindle:    ""
+    kindle:    "https://www.amazon.com/dp/B0HCNKQ9KV"
   }
 };
 /* ======================= end of AMAZON LINKS ============================ */
