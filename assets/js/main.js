@@ -55,6 +55,10 @@ var AMAZON = {
   "pride-and-prejudice": {       /* Pride and Prejudice: Exam Edition */
     paperback: "",
     kindle:    "https://www.amazon.com/dp/B0HCNKQ9KV"
+  },
+  "paradise-lost-9": {           /* Paradise Lost, Book IX: Exam Edition (coming soon on Amazon) */
+    paperback: "",
+    kindle:    ""
   }
 };
 /* ======================= end of AMAZON LINKS ============================ */

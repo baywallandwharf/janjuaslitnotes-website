@@ -1339,6 +1339,26 @@ h1 .h1-main{display:block}
   .ftable.cols10{min-width:2240px}
   .ftable.cols10 tbody th{width:6.5%}
 }
+/* ---------- ELEVEN BOOKS (Paradise Lost, Book IX, Book 11; additions only) ---------- */
+/* home hero: eleven covers in three rows of four (the last row holds three), the even ones set a little lower */
+.hero-books.n11{grid-template-columns:repeat(4,1fr);gap:14px 12px;max-width:520px}
+.hero-books.n11 .hb:nth-child(4n+1) .cover{transform:rotate(-2deg)}
+.hero-books.n11 .hb:nth-child(4n+2) .cover{transform:rotate(1.5deg) translateY(12px)}
+.hero-books.n11 .hb:nth-child(4n+3) .cover{transform:rotate(2deg)}
+.hero-books.n11 .hb:nth-child(4n+4) .cover{transform:rotate(-1.5deg) translateY(12px)}
+.hero-books.n11 .hb .hb-cap{margin-top:10px;font-size:.5rem;letter-spacing:.04em}
+.hero-books.n11 .hb:nth-child(4n+2) .hb-cap,.hero-books.n11 .hb:nth-child(4n+4) .hb-cap{margin-top:24px}
+.hero-books.n11 .hb:hover .cover{transform:translateY(-6px) rotate(0)}
+@media(min-width:760px){
+  .hero-books.n11 .hb-cap{font-size:.56rem;letter-spacing:.05em}
+}
+/* the comparison table with eleven books: the table scrolls */
+.ftable.cols11{min-width:2000px}
+.ftable.cols11 tbody th{width:8.5%}
+@media(max-width:759px){
+  .ftable.cols11{min-width:2440px}
+  .ftable.cols11 tbody th{width:6%}
+}
 /* a novel's chapter page inside a free sample unit (Pride and Prejudice) */
 .su-box.chp .lbl small{font-family:var(--font-ui);font-weight:600;letter-spacing:.08em;margin-left:8px;color:var(--ink-mute)}
 .su-box.chp ul{margin:10px 0 0 1.2em;font-size:.98rem;color:var(--ink)}
