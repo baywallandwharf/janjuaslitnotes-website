@@ -1359,6 +1359,71 @@ h1 .h1-main{display:block}
   .ftable.cols11{min-width:2440px}
   .ftable.cols11 tbody th{width:6%}
 }
+/* ---------- TWELVE BOOKS (John Donne, Selected Poems, Book 12; additions only) ---------- */
+/* home hero: twelve covers in three full rows of four, set like the eleven */
+.hero-books.n12{grid-template-columns:repeat(4,1fr);gap:14px 12px;max-width:520px}
+.hero-books.n12 .hb:nth-child(4n+1) .cover{transform:rotate(-2deg)}
+.hero-books.n12 .hb:nth-child(4n+2) .cover{transform:rotate(1.5deg) translateY(12px)}
+.hero-books.n12 .hb:nth-child(4n+3) .cover{transform:rotate(2deg)}
+.hero-books.n12 .hb:nth-child(4n+4) .cover{transform:rotate(-1.5deg) translateY(12px)}
+.hero-books.n12 .hb .hb-cap{margin-top:10px;font-size:.5rem;letter-spacing:.04em}
+.hero-books.n12 .hb:nth-child(4n+2) .hb-cap,.hero-books.n12 .hb:nth-child(4n+4) .hb-cap{margin-top:24px}
+.hero-books.n12 .hb:hover .cover{transform:translateY(-6px) rotate(0)}
+@media(min-width:760px){
+  .hero-books.n12 .hb-cap{font-size:.56rem;letter-spacing:.05em}
+}
+/* the comparison table with twelve books: the table scrolls */
+.ftable.cols12{min-width:2160px}
+.ftable.cols12 tbody th{width:8%}
+@media(max-width:759px){
+  .ftable.cols12{min-width:2640px}
+  .ftable.cols12 tbody th{width:5.5%}
+}
+/* ---------- THIRTEEN BOOKS (The Rape of the Lock, Book 13; additions only) ---------- */
+/* home hero: thirteen covers: three full rows of four and a last row of one, set like the twelve */
+.hero-books.n13{grid-template-columns:repeat(4,1fr);gap:14px 12px;max-width:520px}
+.hero-books.n13 .hb:nth-child(4n+1) .cover{transform:rotate(-2deg)}
+.hero-books.n13 .hb:nth-child(4n+2) .cover{transform:rotate(1.5deg) translateY(12px)}
+.hero-books.n13 .hb:nth-child(4n+3) .cover{transform:rotate(2deg)}
+.hero-books.n13 .hb:nth-child(4n+4) .cover{transform:rotate(-1.5deg) translateY(12px)}
+.hero-books.n13 .hb .hb-cap{margin-top:10px;font-size:.5rem;letter-spacing:.04em}
+.hero-books.n13 .hb:nth-child(4n+2) .hb-cap,.hero-books.n13 .hb:nth-child(4n+4) .hb-cap{margin-top:24px}
+.hero-books.n13 .hb:hover .cover{transform:translateY(-6px) rotate(0)}
+/* the thirteenth cover stands alone in the last row: centred, one column wide */
+.hero-books.n13 .hb:nth-child(13){grid-column:1 / -1;justify-self:center;width:calc((100% - 36px) / 4)}
+@media(min-width:760px){
+  .hero-books.n13 .hb-cap{font-size:.56rem;letter-spacing:.05em}
+}
+/* the comparison table with thirteen books: the table scrolls */
+.ftable.cols13{min-width:2340px}
+.ftable.cols13 tbody th{width:8%}
+@media(max-width:759px){
+  .ftable.cols13{min-width:2860px}
+  .ftable.cols13 tbody th{width:5.5%}
+}
+/* ---------- FOURTEEN BOOKS (Doctor Faustus, Book 14; additions only) ---------- */
+/* home hero: fourteen covers: three full rows of four and a last row of two, set like the thirteen */
+.hero-books.n14{grid-template-columns:repeat(4,1fr);gap:14px 12px;max-width:520px}
+.hero-books.n14 .hb:nth-child(4n+1) .cover{transform:rotate(-2deg)}
+.hero-books.n14 .hb:nth-child(4n+2) .cover{transform:rotate(1.5deg) translateY(12px)}
+.hero-books.n14 .hb:nth-child(4n+3) .cover{transform:rotate(2deg)}
+.hero-books.n14 .hb:nth-child(4n+4) .cover{transform:rotate(-1.5deg) translateY(12px)}
+.hero-books.n14 .hb .hb-cap{margin-top:10px;font-size:.5rem;letter-spacing:.04em}
+.hero-books.n14 .hb:nth-child(4n+2) .hb-cap,.hero-books.n14 .hb:nth-child(4n+4) .hb-cap{margin-top:24px}
+.hero-books.n14 .hb:hover .cover{transform:translateY(-6px) rotate(0)}
+/* the last two covers stand in the middle two columns of the last row */
+.hero-books.n14 .hb:nth-child(13){grid-column:2}
+.hero-books.n14 .hb:nth-child(14){grid-column:3}
+@media(min-width:760px){
+  .hero-books.n14 .hb-cap{font-size:.56rem;letter-spacing:.05em}
+}
+/* the comparison table with fourteen books: the table scrolls */
+.ftable.cols14{min-width:2500px}
+.ftable.cols14 tbody th{width:7.5%}
+@media(max-width:759px){
+  .ftable.cols14{min-width:3080px}
+  .ftable.cols14 tbody th{width:5%}
+}
 /* a novel's chapter page inside a free sample unit (Pride and Prejudice) */
 .su-box.chp .lbl small{font-family:var(--font-ui);font-weight:600;letter-spacing:.08em;margin-left:8px;color:var(--ink-mute)}
 .su-box.chp ul{margin:10px 0 0 1.2em;font-size:.98rem;color:var(--ink)}
