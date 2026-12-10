@@ -1445,6 +1445,26 @@ h1 .h1-main{display:block}
   .ftable.cols15{min-width:3300px}
   .ftable.cols15 tbody th{width:4.7%}
 }
+/* ---------- SIXTEEN BOOKS (A Portrait of the Artist as a Young Man, Book 16; additions only) ---------- */
+/* home hero: sixteen covers: four full rows of four */
+.hero-books.n16{grid-template-columns:repeat(4,1fr);gap:14px 12px;max-width:560px}
+.hero-books.n16 .hb:nth-child(4n+1) .cover{transform:rotate(-2deg)}
+.hero-books.n16 .hb:nth-child(4n+2) .cover{transform:rotate(1.5deg) translateY(12px)}
+.hero-books.n16 .hb:nth-child(4n+3) .cover{transform:rotate(-1deg)}
+.hero-books.n16 .hb:nth-child(4n+4) .cover{transform:rotate(2deg) translateY(12px)}
+.hero-books.n16 .hb .hb-cap{margin-top:10px;font-size:.5rem;letter-spacing:.03em}
+.hero-books.n16 .hb:nth-child(4n+2) .hb-cap,.hero-books.n16 .hb:nth-child(4n+4) .hb-cap{margin-top:24px}
+.hero-books.n16 .hb:hover .cover{transform:translateY(-6px) rotate(0)}
+@media(min-width:760px){
+  .hero-books.n16 .hb-cap{font-size:.56rem;letter-spacing:.04em}
+}
+/* the comparison table with sixteen books: the table scrolls */
+.ftable.cols16{min-width:2820px}
+.ftable.cols16 tbody th{width:6.6%}
+@media(max-width:759px){
+  .ftable.cols16{min-width:3500px}
+  .ftable.cols16 tbody th{width:4.4%}
+}
 /* a novel's chapter page inside a free sample unit (Pride and Prejudice) */
 .su-box.chp .lbl small{font-family:var(--font-ui);font-weight:600;letter-spacing:.08em;margin-left:8px;color:var(--ink-mute)}
 .su-box.chp ul{margin:10px 0 0 1.2em;font-size:.98rem;color:var(--ink)}
