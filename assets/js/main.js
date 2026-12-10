@@ -56,9 +56,9 @@ var AMAZON = {
     paperback: "",
     kindle:    "https://www.amazon.com/dp/B0HCNKQ9KV"
   },
-  "paradise-lost-9": {           /* Paradise Lost, Book IX: Exam Edition (coming soon on Amazon) */
+  "paradise-lost-9": {           /* Paradise Lost, Book IX: Exam Edition */
     paperback: "",
-    kindle:    ""
+    kindle:    "https://www.amazon.com/dp/B0HVFNH43J"
   },
   "donne": {                     /* John Donne, Selected Poems: Exam Edition (coming soon on Amazon) */
     paperback: "",
@@ -73,6 +73,10 @@ var AMAZON = {
     kindle:    ""
   },
   "gullivers-travels": {         /* Gulliver's Travels: Exam Edition (coming soon on Amazon) */
+    paperback: "",
+    kindle:    ""
+  },
+  "a-portrait-of-the-artist-as-a-young-man": {   /* A Portrait of the Artist as a Young Man: Exam Edition (coming soon on Amazon) */
     paperback: "",
     kindle:    ""
   }

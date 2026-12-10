@@ -23,6 +23,7 @@
     <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-rape-of-the-lock.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-doctor-faustus.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-gullivers-travels.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-a-portrait-of-the-artist-as-a-young-man.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.janjuaslitnotes.com/books/general-prologue-study-guide/</loc>
@@ -124,6 +125,15 @@
     <lastmod>2026-12-10</lastmod>
   </url>
   <url>
+    <loc>https://www.janjuaslitnotes.com/books/a-portrait-of-the-artist-as-a-young-man-study-guide/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-a-portrait-of-the-artist-as-a-young-man.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.janjuaslitnotes.com/books/a-portrait-of-the-artist-as-a-young-man-study-guide/sample/</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
     <loc>https://www.janjuaslitnotes.com/books/pride-and-prejudice-study-guide/sample/</loc>
     <lastmod>2026-12-10</lastmod>
   </url>
@@ -177,6 +187,7 @@
     <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-rape-of-the-lock.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-doctor-faustus.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-gullivers-travels.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-a-portrait-of-the-artist-as-a-young-man.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.janjuaslitnotes.com/coming-next/</loc>
@@ -256,6 +267,10 @@
   </url>
   <url>
     <loc>https://www.janjuaslitnotes.com/downloads/gullivers-travels-study-guide-free-sample.pdf</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://www.janjuaslitnotes.com/downloads/a-portrait-of-the-artist-as-a-young-man-study-guide-free-sample.pdf</loc>
     <lastmod>2026-12-10</lastmod>
   </url>
 </urlset>
