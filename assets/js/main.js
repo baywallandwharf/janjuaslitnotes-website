@@ -60,9 +60,9 @@ var AMAZON = {
     paperback: "",
     kindle:    "https://www.amazon.com/dp/B0HVFNH43J"
   },
-  "donne": {                     /* John Donne, Selected Poems: Exam Edition (coming soon on Amazon) */
+  "donne": {                     /* John Donne, Selected Poems: Exam Edition */
     paperback: "",
-    kindle:    ""
+    kindle:    "https://www.amazon.com/dp/B0HVFPVRJZ"
   },
   "rape-of-the-lock": {          /* The Rape of the Lock: Exam Edition (coming soon on Amazon) */
     paperback: "",
