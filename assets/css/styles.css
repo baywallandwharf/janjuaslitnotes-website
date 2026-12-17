@@ -1477,3 +1477,7 @@ h1 .h1-main{display:block}
 .prose .quote-bank li{margin-bottom:14px}
 .prose .info-card{margin-top:40px}
 @media(min-width:1120px) and (max-width:1279px){.nav-links a{padding:9px 8px}}
+/* the Blog button beside the menu button, shown only while the full menu is hidden */
+.nav-blog{font-family:var(--font-l);font-weight:600;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink);text-decoration:none;padding:8px 14px;border:1.5px solid var(--ink);border-radius:999px}
+.nav-blog:hover{background:var(--ink);color:#fff}
+@media(min-width:1120px){.nav-blog{display:none}}
