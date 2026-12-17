@@ -64,13 +64,13 @@ var AMAZON = {
     paperback: "",
     kindle:    "https://www.amazon.com/dp/B0HVFPVRJZ"
   },
-  "rape-of-the-lock": {          /* The Rape of the Lock: Exam Edition (coming soon on Amazon) */
+  "rape-of-the-lock": {          /* The Rape of the Lock: Exam Edition */
     paperback: "",
-    kindle:    ""
+    kindle:    "https://www.amazon.com/dp/B0HW4MPMR6"
   },
-  "doctor-faustus": {            /* Doctor Faustus: Exam Edition (coming soon on Amazon) */
+  "doctor-faustus": {            /* Doctor Faustus: Exam Edition */
     paperback: "",
-    kindle:    ""
+    kindle:    "https://www.amazon.com/dp/B0HW4QMTXJ"
   },
   "gullivers-travels": {         /* Gulliver's Travels: Exam Edition (coming soon on Amazon) */
     paperback: "",
