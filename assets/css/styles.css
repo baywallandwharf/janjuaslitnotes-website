@@ -1470,3 +1470,10 @@ h1 .h1-main{display:block}
 .su-box.chp ul{margin:10px 0 0 1.2em;font-size:.98rem;color:var(--ink)}
 .su-box.chp ul li + li{margin-top:4px}
 .su-box.chp + .playtext{margin-top:24px}
+
+/* study notes (blog): lists inside prose */
+.prose ul:not(.ticklist),.prose ol{margin:0 0 20px 1.3em;padding:0}
+.prose li{margin-bottom:8px;max-width:40em;color:var(--ink)}
+.prose .quote-bank li{margin-bottom:14px}
+.prose .info-card{margin-top:40px}
+@media(min-width:1120px) and (max-width:1279px){.nav-links a{padding:9px 8px}}
