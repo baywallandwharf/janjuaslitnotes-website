@@ -79,6 +79,10 @@ var AMAZON = {
   "a-portrait-of-the-artist-as-a-young-man": {   /* A Portrait of the Artist as a Young Man: Exam Edition (coming soon on Amazon) */
     paperback: "",
     kindle:    ""
+  },
+  "great-expectations": {        /* Great Expectations: Exam Edition (coming soon on Amazon) */
+    paperback: "",
+    kindle:    ""
   }
 };
 /* ======================= end of AMAZON LINKS ============================ */
