@@ -83,6 +83,10 @@ var AMAZON = {
   "great-expectations": {        /* Great Expectations: Exam Edition (coming soon on Amazon) */
     paperback: "",
     kindle:    ""
+  },
+  "a-tale-of-two-cities": {      /* A Tale of Two Cities: Exam Edition (coming soon on Amazon) */
+    paperback: "",
+    kindle:    ""
   }
 };
 /* ======================= end of AMAZON LINKS ============================ */
