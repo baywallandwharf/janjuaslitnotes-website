@@ -72,13 +72,13 @@ var AMAZON = {
     paperback: "",
     kindle:    "https://www.amazon.com/dp/B0HW4QMTXJ"
   },
-  "gullivers-travels": {         /* Gulliver's Travels: Exam Edition (coming soon on Amazon) */
+  "gullivers-travels": {         /* Gulliver's Travels: Exam Edition */
     paperback: "",
-    kindle:    ""
+    kindle:    "https://www.amazon.com/dp/B0HX27N3WJ"
   },
-  "a-portrait-of-the-artist-as-a-young-man": {   /* A Portrait of the Artist as a Young Man: Exam Edition (coming soon on Amazon) */
+  "a-portrait-of-the-artist-as-a-young-man": {   /* A Portrait of the Artist as a Young Man: Exam Edition */
     paperback: "",
-    kindle:    ""
+    kindle:    "https://www.amazon.com/dp/B0HX29FB7C"
   },
   "great-expectations": {        /* Great Expectations: Exam Edition (coming soon on Amazon) */
     paperback: "",
