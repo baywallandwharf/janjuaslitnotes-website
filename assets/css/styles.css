@@ -1525,6 +1525,27 @@ h1 .h1-main{display:block}
 @media(min-width:760px){
   .hero-books.n19 .hb-cap{font-size:.48rem;letter-spacing:.03em}
 }
+/* ---------- TWENTY BOOKS (Songs of Innocence and of Experience, Book 20; additions only) ---------- */
+/* home hero: twenty covers: four rows of five */
+.hero-books.n20{grid-template-columns:repeat(5,1fr);gap:28px 10px;max-width:520px}
+.hero-books.n20 .hb:nth-child(5n+1) .cover{transform:rotate(-2deg)}
+.hero-books.n20 .hb:nth-child(5n+2) .cover{transform:rotate(1.5deg) translateY(12px)}
+.hero-books.n20 .hb:nth-child(5n+3) .cover{transform:rotate(-1deg)}
+.hero-books.n20 .hb:nth-child(5n+4) .cover{transform:rotate(2deg) translateY(12px)}
+.hero-books.n20 .hb:nth-child(5n+5) .cover{transform:rotate(-1.5deg)}
+.hero-books.n20 .hb .hb-cap{margin-top:10px;font-size:.42rem;letter-spacing:.02em}
+.hero-books.n20 .hb:nth-child(2n) .hb-cap{margin-top:24px}
+.hero-books.n20 .hb:hover .cover{transform:translateY(-6px) rotate(0)}
+@media(min-width:760px){
+  .hero-books.n20 .hb-cap{font-size:.48rem;letter-spacing:.03em}
+}
+/* the comparison table with twenty books: the table scrolls */
+.ftable.cols20{min-width:3500px}
+.ftable.cols20 tbody th{width:5.6%}
+@media(max-width:759px){
+  .ftable.cols20{min-width:4340px}
+  .ftable.cols20 tbody th{width:3.8%}
+}
 /* the comparison table with nineteen books: the table scrolls */
 .ftable.cols19{min-width:3320px}
 .ftable.cols19 tbody th{width:5.9%}

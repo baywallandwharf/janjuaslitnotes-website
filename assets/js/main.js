@@ -91,6 +91,10 @@ var AMAZON = {
   "keats": {                     /* John Keats, Selected Poems: Exam Edition (coming soon on Amazon) */
     paperback: "",
     kindle:    ""
+  },
+  "blake": {                     /* Songs of Innocence and of Experience: Exam Edition (coming soon on Amazon) */
+    paperback: "",
+    kindle:    ""
   }
 };
 /* ======================= end of AMAZON LINKS ============================ */
