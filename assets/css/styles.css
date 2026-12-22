@@ -1618,3 +1618,26 @@ h1 .h1-main{display:block}
   .ftable.cols22{min-width:4780px}
   .ftable.cols22 tbody th{width:3.4%}
 }
+/* ---------- TWENTY-THREE BOOKS (Heart of Darkness, Book 23; additions only) ---------- */
+/* home hero: twenty-three covers: four rows of six on twelve half-columns, the last row of five centred */
+.hero-books.n23{grid-template-columns:repeat(12,1fr);gap:20px 10px;max-width:600px}
+.hero-books.n23 .hb{grid-column:span 2}
+.hero-books.n23 .hb:nth-child(19){grid-column:2 / span 2}
+.hero-books.n23 .hb:nth-child(6n+1) .cover{transform:rotate(-2deg)}
+.hero-books.n23 .hb:nth-child(6n+2) .cover{transform:rotate(1.5deg) translateY(12px)}
+.hero-books.n23 .hb:nth-child(6n+3) .cover{transform:rotate(-1deg)}
+.hero-books.n23 .hb:nth-child(6n+4) .cover{transform:rotate(2deg) translateY(12px)}
+.hero-books.n23 .hb:nth-child(6n+5) .cover{transform:rotate(-1.5deg)}
+.hero-books.n23 .hb:nth-child(6n+6) .cover{transform:rotate(1deg) translateY(12px)}
+.hero-books.n23 .hb .hb-cap{margin-top:18px;font-size:.42rem;letter-spacing:.02em}
+.hero-books.n23 .hb:hover .cover{transform:translateY(-6px) rotate(0)}
+@media(min-width:760px){
+  .hero-books.n23 .hb-cap{font-size:.48rem}
+}
+/* the comparison table with twenty-three books: the table scrolls */
+.ftable.cols23{min-width:4040px}
+.ftable.cols23 tbody th{width:4.9%}
+@media(max-width:759px){
+  .ftable.cols23{min-width:5000px}
+  .ftable.cols23 tbody th{width:3.3%}
+}

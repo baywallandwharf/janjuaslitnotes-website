@@ -103,6 +103,10 @@ var AMAZON = {
   "frankenstein": {              /* Frankenstein: Exam Edition (coming soon on Amazon) */
     paperback: "",
     kindle:    ""
+  },
+  "heart-of-darkness": {         /* Heart of Darkness: Exam Edition (coming soon on Amazon) */
+    paperback: "",
+    kindle:    ""
   }
 };
 /* ======================= end of AMAZON LINKS ============================ */
