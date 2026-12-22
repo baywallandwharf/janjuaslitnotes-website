@@ -30,6 +30,7 @@
     <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-blake.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-wuthering-heights.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-frankenstein.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-heart-of-darkness.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.janjuaslitnotes.com/books/general-prologue-study-guide/</loc>
@@ -190,6 +191,15 @@
     <lastmod>2026-12-22</lastmod>
   </url>
   <url>
+    <loc>https://www.janjuaslitnotes.com/books/heart-of-darkness-study-guide/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-heart-of-darkness.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.janjuaslitnotes.com/books/heart-of-darkness-study-guide/sample/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
     <loc>https://www.janjuaslitnotes.com/books/songs-of-innocence-and-of-experience-study-guide/sample/</loc>
     <lastmod>2026-12-22</lastmod>
   </url>
@@ -254,6 +264,7 @@
     <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-blake.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-wuthering-heights.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-frankenstein.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-heart-of-darkness.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.janjuaslitnotes.com/coming-next/</loc>
@@ -361,6 +372,10 @@
   </url>
   <url>
     <loc>https://www.janjuaslitnotes.com/downloads/frankenstein-study-guide-free-sample.pdf</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://www.janjuaslitnotes.com/downloads/heart-of-darkness-study-guide-free-sample.pdf</loc>
     <lastmod>2026-12-22</lastmod>
   </url>
   <url>
@@ -541,6 +556,14 @@
   </url>
   <url>
     <loc>https://www.janjuaslitnotes.com/blog/creature-in-frankenstein-victim-or-villain-model-essay/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://www.janjuaslitnotes.com/blog/heart-of-darkness-quotes-explained/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://www.janjuaslitnotes.com/blog/kurtz-character-sketch-model-essay/</loc>
     <lastmod>2026-12-17</lastmod>
   </url>
 </urlset>
