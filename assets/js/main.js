@@ -107,6 +107,10 @@ var AMAZON = {
   "heart-of-darkness": {         /* Heart of Darkness: Exam Edition (coming soon on Amazon) */
     paperback: "",
     kindle:    ""
+  },
+  "the-tempest": {               /* The Tempest: Exam Edition (coming soon on Amazon) */
+    paperback: "",
+    kindle:    ""
   }
 };
 /* ======================= end of AMAZON LINKS ============================ */
