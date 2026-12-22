@@ -1591,3 +1591,30 @@ h1 .h1-main{display:block}
   .ftable.cols21{min-width:4560px}
   .ftable.cols21 tbody th{width:3.6%}
 }
+/* ---------- TWENTY-TWO BOOKS (Frankenstein, Book 22; additions only) ---------- */
+/* home hero: twenty-two covers: four rows of six, the last row of four centred */
+.hero-books.n22{grid-template-columns:repeat(6,1fr);gap:20px 10px;max-width:600px}
+.hero-books.n22 .hb:nth-child(19){grid-column:2}
+.hero-books.n22 .hb:nth-child(6n+1) .cover{transform:rotate(-2deg)}
+.hero-books.n22 .hb:nth-child(6n+2) .cover{transform:rotate(1.5deg) translateY(12px)}
+.hero-books.n22 .hb:nth-child(6n+3) .cover{transform:rotate(-1deg)}
+.hero-books.n22 .hb:nth-child(6n+4) .cover{transform:rotate(2deg) translateY(12px)}
+.hero-books.n22 .hb:nth-child(6n+5) .cover{transform:rotate(-1.5deg)}
+.hero-books.n22 .hb:nth-child(6n+6) .cover{transform:rotate(1deg) translateY(12px)}
+/* the last row starts in the second column, so it takes that column's tilt and drop */
+.hero-books.n22 .hb:nth-child(19) .cover{transform:rotate(1.5deg) translateY(12px)}
+.hero-books.n22 .hb:nth-child(20) .cover{transform:rotate(-1deg)}
+.hero-books.n22 .hb:nth-child(21) .cover{transform:rotate(2deg) translateY(12px)}
+.hero-books.n22 .hb:nth-child(22) .cover{transform:rotate(-1.5deg)}
+.hero-books.n22 .hb .hb-cap{margin-top:18px;font-size:.42rem;letter-spacing:.02em}
+.hero-books.n22 .hb:hover .cover{transform:translateY(-6px) rotate(0)}
+@media(min-width:760px){
+  .hero-books.n22 .hb-cap{font-size:.48rem}
+}
+/* the comparison table with twenty-two books: the table scrolls */
+.ftable.cols22{min-width:3860px}
+.ftable.cols22 tbody th{width:5.1%}
+@media(max-width:759px){
+  .ftable.cols22{min-width:4780px}
+  .ftable.cols22 tbody th{width:3.4%}
+}
