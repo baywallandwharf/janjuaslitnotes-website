@@ -1682,3 +1682,27 @@ h1 .h1-main{display:block}
   .ftable.cols25{min-width:5420px}
   .ftable.cols25 tbody th{width:3.1%}
 }
+/* ---------- TWENTY-SIX BOOKS (A Doll's House, Book 26; additions only) ---------- */
+/* home hero: twenty-six covers: rows of four, six, six, six and four on twelve half-columns */
+.hero-books.n26{grid-template-columns:repeat(12,1fr);gap:18px 10px;max-width:600px}
+.hero-books.n26 .hb{grid-column:span 2}
+.hero-books.n26 .hb:nth-child(1),.hero-books.n26 .hb:nth-child(23){grid-column:3 / span 2}
+.hero-books.n26 .hb:nth-child(5){grid-column:1 / span 2}
+.hero-books.n26 .hb:nth-child(4n+1) .cover{transform:rotate(-2deg)}
+.hero-books.n26 .hb:nth-child(4n+2) .cover{transform:rotate(1.5deg) translateY(12px)}
+.hero-books.n26 .hb:nth-child(4n+3) .cover{transform:rotate(-1deg)}
+.hero-books.n26 .hb:nth-child(4n+4) .cover{transform:rotate(2deg) translateY(12px)}
+.hero-books.n26 .hb .hb-cap{margin-top:18px;font-size:.42rem;letter-spacing:.02em}
+.hero-books.n26 .hb:hover .cover{transform:translateY(-6px) rotate(0)}
+@media(min-width:760px){
+  .hero-books.n26 .hb-cap{font-size:.48rem}
+}
+/* the comparison table with twenty-six books: the table scrolls */
+.ftable.cols26{min-width:4550px}
+.ftable.cols26 tbody th{width:4.3%}
+@media(max-width:759px){
+  .ftable.cols26{min-width:5630px}
+  .ftable.cols26 tbody th{width:3%}
+}
+/* a prose play in numbered speeches (A Doll's House): the speaker's name before the speech */
+.playtext .spkn{font-family:var(--font-ui);font-weight:700;font-size:.78em;letter-spacing:.09em;text-transform:uppercase;color:var(--navy);margin-right:.3em}
