@@ -1706,3 +1706,24 @@ h1 .h1-main{display:block}
 }
 /* a prose play in numbered speeches (A Doll's House): the speaker's name before the speech */
 .playtext .spkn{font-family:var(--font-ui);font-weight:700;font-size:.78em;letter-spacing:.09em;text-transform:uppercase;color:var(--navy);margin-right:.3em}
+/* ---------- TWENTY-SEVEN BOOKS (Jane Eyre, Book 27; additions only) ---------- */
+/* home hero: twenty-seven covers: four rows of six and one of three on twelve half-columns */
+.hero-books.n27{grid-template-columns:repeat(12,1fr);gap:18px 10px;max-width:600px}
+.hero-books.n27 .hb{grid-column:span 2}
+.hero-books.n27 .hb:nth-child(25){grid-column:4 / span 2}
+.hero-books.n27 .hb:nth-child(4n+1) .cover{transform:rotate(-2deg)}
+.hero-books.n27 .hb:nth-child(4n+2) .cover{transform:rotate(1.5deg) translateY(12px)}
+.hero-books.n27 .hb:nth-child(4n+3) .cover{transform:rotate(-1deg)}
+.hero-books.n27 .hb:nth-child(4n+4) .cover{transform:rotate(2deg) translateY(12px)}
+.hero-books.n27 .hb .hb-cap{margin-top:18px;font-size:.42rem;letter-spacing:.02em}
+.hero-books.n27 .hb:hover .cover{transform:translateY(-6px) rotate(0)}
+@media(min-width:760px){
+  .hero-books.n27 .hb-cap{font-size:.48rem}
+}
+/* the comparison table with twenty-seven books: the table scrolls */
+.ftable.cols27{min-width:4720px}
+.ftable.cols27 tbody th{width:4.1%}
+@media(max-width:759px){
+  .ftable.cols27{min-width:5840px}
+  .ftable.cols27 tbody th{width:2.9%}
+}

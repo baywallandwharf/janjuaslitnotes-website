@@ -119,6 +119,10 @@ var AMAZON = {
   "a-dolls-house": {             /* A Doll's House: Exam Edition (coming soon on Amazon) */
     paperback: "",
     kindle:    ""
+  },
+  "jane-eyre": {                 /* Jane Eyre: Exam Edition (coming soon on Amazon) */
+    paperback: "",
+    kindle:    ""
   }
 };
 /* ======================= end of AMAZON LINKS ============================ */

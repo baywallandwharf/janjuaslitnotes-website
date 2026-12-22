@@ -34,6 +34,7 @@
     <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-the-tempest.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-julius-caesar.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-a-dolls-house.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-jane-eyre.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.janjuaslitnotes.com/books/general-prologue-study-guide/</loc>
@@ -230,6 +231,15 @@
     <lastmod>2026-12-22</lastmod>
   </url>
   <url>
+    <loc>https://www.janjuaslitnotes.com/books/jane-eyre-study-guide/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-jane-eyre.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.janjuaslitnotes.com/books/jane-eyre-study-guide/sample/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
     <loc>https://www.janjuaslitnotes.com/books/songs-of-innocence-and-of-experience-study-guide/sample/</loc>
     <lastmod>2026-12-22</lastmod>
   </url>
@@ -298,6 +308,7 @@
     <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-the-tempest.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-julius-caesar.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-a-dolls-house.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-jane-eyre.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.janjuaslitnotes.com/coming-next/</loc>
@@ -421,6 +432,10 @@
   </url>
   <url>
     <loc>https://www.janjuaslitnotes.com/downloads/a-dolls-house-study-guide-free-sample.pdf</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://www.janjuaslitnotes.com/downloads/jane-eyre-study-guide-free-sample.pdf</loc>
     <lastmod>2026-12-22</lastmod>
   </url>
   <url>
@@ -633,6 +648,14 @@
   </url>
   <url>
     <loc>https://www.janjuaslitnotes.com/blog/nora-character-sketch-model-essay/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://www.janjuaslitnotes.com/blog/jane-eyre-quotes-explained/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://www.janjuaslitnotes.com/blog/jane-eyre-character-sketch-model-essay/</loc>
     <lastmod>2026-12-17</lastmod>
   </url>
 </urlset>
