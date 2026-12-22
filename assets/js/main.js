@@ -111,6 +111,10 @@ var AMAZON = {
   "the-tempest": {               /* The Tempest: Exam Edition (coming soon on Amazon) */
     paperback: "",
     kindle:    ""
+  },
+  "julius-caesar": {             /* Julius Caesar: Exam Edition (coming soon on Amazon) */
+    paperback: "",
+    kindle:    ""
   }
 };
 /* ======================= end of AMAZON LINKS ============================ */

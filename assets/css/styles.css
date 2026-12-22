@@ -1662,3 +1662,23 @@ h1 .h1-main{display:block}
   .ftable.cols24{min-width:5210px}
   .ftable.cols24 tbody th{width:3.2%}
 }
+/* ---------- TWENTY-FIVE BOOKS (Julius Caesar, Book 25; additions only) ---------- */
+/* home hero: twenty-five covers: five full rows of five */
+.hero-books.n25{grid-template-columns:repeat(5,1fr);gap:18px 14px;max-width:540px}
+.hero-books.n25 .hb:nth-child(5n+1) .cover{transform:rotate(-2deg)}
+.hero-books.n25 .hb:nth-child(5n+2) .cover{transform:rotate(1.5deg) translateY(12px)}
+.hero-books.n25 .hb:nth-child(5n+3) .cover{transform:rotate(-1deg)}
+.hero-books.n25 .hb:nth-child(5n+4) .cover{transform:rotate(2deg) translateY(12px)}
+.hero-books.n25 .hb:nth-child(5n+5) .cover{transform:rotate(-1.5deg)}
+.hero-books.n25 .hb .hb-cap{margin-top:18px;font-size:.46rem;letter-spacing:.02em}
+.hero-books.n25 .hb:hover .cover{transform:translateY(-6px) rotate(0)}
+@media(min-width:760px){
+  .hero-books.n25 .hb-cap{font-size:.52rem}
+}
+/* the comparison table with twenty-five books: the table scrolls */
+.ftable.cols25{min-width:4380px}
+.ftable.cols25 tbody th{width:4.5%}
+@media(max-width:759px){
+  .ftable.cols25{min-width:5420px}
+  .ftable.cols25 tbody th{width:3.1%}
+}
