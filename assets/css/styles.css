@@ -1641,3 +1641,24 @@ h1 .h1-main{display:block}
   .ftable.cols23{min-width:5000px}
   .ftable.cols23 tbody th{width:3.3%}
 }
+/* ---------- TWENTY-FOUR BOOKS (The Tempest, Book 24; additions only) ---------- */
+/* home hero: twenty-four covers: four rows of six, full rows */
+.hero-books.n24{grid-template-columns:repeat(6,1fr);gap:20px 10px;max-width:600px}
+.hero-books.n24 .hb:nth-child(6n+1) .cover{transform:rotate(-2deg)}
+.hero-books.n24 .hb:nth-child(6n+2) .cover{transform:rotate(1.5deg) translateY(12px)}
+.hero-books.n24 .hb:nth-child(6n+3) .cover{transform:rotate(-1deg)}
+.hero-books.n24 .hb:nth-child(6n+4) .cover{transform:rotate(2deg) translateY(12px)}
+.hero-books.n24 .hb:nth-child(6n+5) .cover{transform:rotate(-1.5deg)}
+.hero-books.n24 .hb:nth-child(6n+6) .cover{transform:rotate(1deg) translateY(12px)}
+.hero-books.n24 .hb .hb-cap{margin-top:18px;font-size:.42rem;letter-spacing:.02em}
+.hero-books.n24 .hb:hover .cover{transform:translateY(-6px) rotate(0)}
+@media(min-width:760px){
+  .hero-books.n24 .hb-cap{font-size:.48rem}
+}
+/* the comparison table with twenty-four books: the table scrolls */
+.ftable.cols24{min-width:4210px}
+.ftable.cols24 tbody th{width:4.7%}
+@media(max-width:759px){
+  .ftable.cols24{min-width:5210px}
+  .ftable.cols24 tbody th{width:3.2%}
+}
