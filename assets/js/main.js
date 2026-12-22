@@ -123,6 +123,10 @@ var AMAZON = {
   "jane-eyre": {                 /* Jane Eyre: Exam Edition (coming soon on Amazon) */
     paperback: "",
     kindle:    ""
+  },
+  "the-great-gatsby": {          /* The Great Gatsby: Exam Edition (coming soon on Amazon) */
+    paperback: "",
+    kindle:    ""
   }
 };
 /* ======================= end of AMAZON LINKS ============================ */
