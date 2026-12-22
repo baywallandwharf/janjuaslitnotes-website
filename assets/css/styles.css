@@ -1569,3 +1569,25 @@ h1 .h1-main{display:block}
 .nav-blog{font-family:var(--font-l);font-weight:600;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink);text-decoration:none;padding:8px 14px;border:1.5px solid var(--ink);border-radius:999px}
 .nav-blog:hover{background:var(--ink);color:#fff}
 @media(min-width:1120px){.nav-blog{display:none}}
+/* ---------- TWENTY-ONE BOOKS (Wuthering Heights, Book 21; additions only) ---------- */
+/* home hero: twenty-one covers: three rows of seven */
+.hero-books.n21{grid-template-columns:repeat(7,1fr);gap:20px 8px;max-width:640px}
+.hero-books.n21 .hb:nth-child(7n+1) .cover{transform:rotate(-2deg)}
+.hero-books.n21 .hb:nth-child(7n+2) .cover{transform:rotate(1.5deg) translateY(12px)}
+.hero-books.n21 .hb:nth-child(7n+3) .cover{transform:rotate(-1deg)}
+.hero-books.n21 .hb:nth-child(7n+4) .cover{transform:rotate(2deg) translateY(12px)}
+.hero-books.n21 .hb:nth-child(7n+5) .cover{transform:rotate(-1.5deg)}
+.hero-books.n21 .hb:nth-child(7n+6) .cover{transform:rotate(1deg) translateY(12px)}
+.hero-books.n21 .hb:nth-child(7n+7) .cover{transform:rotate(-1deg)}
+.hero-books.n21 .hb .hb-cap{margin-top:18px;font-size:.4rem;letter-spacing:.02em}
+.hero-books.n21 .hb:hover .cover{transform:translateY(-6px) rotate(0)}
+@media(min-width:760px){
+  .hero-books.n21 .hb-cap{font-size:.44rem}
+}
+/* the comparison table with twenty-one books: the table scrolls */
+.ftable.cols21{min-width:3680px}
+.ftable.cols21 tbody th{width:5.3%}
+@media(max-width:759px){
+  .ftable.cols21{min-width:4560px}
+  .ftable.cols21 tbody th{width:3.6%}
+}
