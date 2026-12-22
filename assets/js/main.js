@@ -115,6 +115,10 @@ var AMAZON = {
   "julius-caesar": {             /* Julius Caesar: Exam Edition (coming soon on Amazon) */
     paperback: "",
     kindle:    ""
+  },
+  "a-dolls-house": {             /* A Doll's House: Exam Edition (coming soon on Amazon) */
+    paperback: "",
+    kindle:    ""
   }
 };
 /* ======================= end of AMAZON LINKS ============================ */
