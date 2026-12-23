@@ -119,6 +119,22 @@ var AMAZON = {
   "a-dolls-house": {             /* A Doll's House: Exam Edition (coming soon on Amazon) */
     paperback: "",
     kindle:    ""
+  },
+  "jane-eyre": {                 /* Jane Eyre: Exam Edition (coming soon on Amazon) */
+    paperback: "",
+    kindle:    ""
+  },
+  "the-great-gatsby": {          /* The Great Gatsby: Exam Edition (coming soon on Amazon) */
+    paperback: "",
+    kindle:    ""
+  },
+  "the-importance-of-being-earnest": {  /* The Importance of Being Earnest: Exam Edition (coming soon on Amazon) */
+    paperback: "",
+    kindle:    ""
+  },
+  "oedipus-rex": {          /* Oedipus Rex: Exam Edition (coming soon on Amazon) */
+    paperback: "",
+    kindle:    ""
   }
 };
 /* ======================= end of AMAZON LINKS ============================ */
