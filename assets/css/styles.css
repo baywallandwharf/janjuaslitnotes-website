@@ -505,7 +505,7 @@
    Janjua's English Lit Notes — site styles
    Built on the house business-website-builder design system (same class
    names as its styles.css), re-skinned to the series brand:
-   ink navy, examiner red, paper cream; Gloock / Instrument Sans /
+   ink navy, examiner red, paper cream; Gloock / Source Sans 3 /
    Source Serif 4 / Source Sans 3.
    ========================================================================== */
 :root{
@@ -527,7 +527,7 @@
   --radius:14px; --radius-sm:10px;
   --max:1180px; --gutter:16px;
   --font-d:'Gloock',Georgia,'Times New Roman',serif;
-  --font-l:'Instrument Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --font-l:'Source Sans 3',system-ui,-apple-system,'Segoe UI',sans-serif;
   --font-b:'Source Serif 4',Georgia,'Times New Roman',serif;
   --font-ui:'Source Sans 3',system-ui,-apple-system,'Segoe UI',sans-serif;
   --head-h:68px;
