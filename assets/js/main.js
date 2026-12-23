@@ -135,6 +135,14 @@ var AMAZON = {
   "oedipus-rex": {          /* Oedipus Rex: Exam Edition (coming soon on Amazon) */
     paperback: "",
     kindle:    ""
+  },
+  "tess-of-the-durbervilles": {  /* Tess of the d'Urbervilles: Exam Edition (coming soon on Amazon) */
+    paperback: "",
+    kindle:    ""
+  },
+  "hard-times": {                /* Hard Times: Exam Edition (coming soon on Amazon) */
+    paperback: "",
+    kindle:    ""
   }
 };
 /* ======================= end of AMAZON LINKS ============================ */

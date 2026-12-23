@@ -38,6 +38,8 @@
     <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-the-great-gatsby.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-the-importance-of-being-earnest.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-oedipus-rex.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-tess-of-the-durbervilles.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-hard-times.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.janjuaslitnotes.com/books/general-prologue-study-guide/</loc>
@@ -310,6 +312,24 @@
     <lastmod>2026-12-22</lastmod>
   </url>
   <url>
+    <loc>https://www.janjuaslitnotes.com/books/tess-of-the-durbervilles-study-guide/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-tess-of-the-durbervilles.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.janjuaslitnotes.com/books/tess-of-the-durbervilles-study-guide/sample/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://www.janjuaslitnotes.com/books/hard-times-study-guide/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-hard-times.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.janjuaslitnotes.com/books/hard-times-study-guide/sample/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
     <loc>https://www.janjuaslitnotes.com/free-samples/</loc>
     <lastmod>2026-12-22</lastmod>
     <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-general-prologue.jpg</image:loc></image:image>
@@ -342,6 +362,8 @@
     <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-the-great-gatsby.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-the-importance-of-being-earnest.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-oedipus-rex.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-tess-of-the-durbervilles.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-hard-times.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.janjuaslitnotes.com/coming-next/</loc>
@@ -481,6 +503,14 @@
   </url>
   <url>
     <loc>https://www.janjuaslitnotes.com/downloads/oedipus-rex-study-guide-free-sample.pdf</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://www.janjuaslitnotes.com/downloads/tess-of-the-durbervilles-study-guide-free-sample.pdf</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://www.janjuaslitnotes.com/downloads/hard-times-study-guide-free-sample.pdf</loc>
     <lastmod>2026-12-22</lastmod>
   </url>
   <url>
@@ -717,6 +747,22 @@
   </url>
   <url>
     <loc>https://www.janjuaslitnotes.com/blog/oedipus-as-a-tragic-hero-model-essay/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://www.janjuaslitnotes.com/blog/tess-of-the-durbervilles-quotes-explained/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://www.janjuaslitnotes.com/blog/tess-as-a-tragic-heroine-model-essay/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://www.janjuaslitnotes.com/blog/hard-times-quotes-explained/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://www.janjuaslitnotes.com/blog/education-in-hard-times-model-essay/</loc>
     <lastmod>2026-12-17</lastmod>
   </url>
   <url>

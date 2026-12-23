@@ -1792,3 +1792,46 @@ h1 .h1-main{display:block}
   .ftable.cols30{min-width:6470px}
   .ftable.cols30 tbody th{width:2.7%}
 }
+
+/* ---------- THIRTY-ONE BOOKS (Tess of the d'Urbervilles, Book 31; additions only) ---------- */
+/* home hero: thirty-one covers: one row of seven and four of six, centred, on fourteen half-columns */
+.hero-books.n31{grid-template-columns:repeat(14,1fr);gap:18px 8px;max-width:640px}
+.hero-books.n31 .hb{grid-column:span 2}
+.hero-books.n31 .hb:nth-child(8),.hero-books.n31 .hb:nth-child(14),.hero-books.n31 .hb:nth-child(20),.hero-books.n31 .hb:nth-child(26){grid-column:2 / span 2}
+.hero-books.n31 .hb:nth-child(4n+1) .cover{transform:rotate(-2deg)}
+.hero-books.n31 .hb:nth-child(4n+2) .cover{transform:rotate(1.5deg) translateY(12px)}
+.hero-books.n31 .hb:nth-child(4n+3) .cover{transform:rotate(-1deg)}
+.hero-books.n31 .hb:nth-child(4n+4) .cover{transform:rotate(2deg) translateY(12px)}
+.hero-books.n31 .hb .hb-cap{margin-top:18px;font-size:.42rem;letter-spacing:.02em}
+.hero-books.n31 .hb:hover .cover{transform:translateY(-6px) rotate(0)}
+@media(min-width:760px){
+  .hero-books.n31 .hb-cap{font-size:.48rem}
+}
+/* the comparison table with thirty-one books: the table scrolls */
+.ftable.cols31{min-width:5400px}
+.ftable.cols31 tbody th{width:3.7%}
+@media(max-width:759px){
+  .ftable.cols31{min-width:6680px}
+  .ftable.cols31 tbody th{width:2.6%}
+}
+
+/* ---------- THIRTY-TWO BOOKS (Hard Times, Book 32; additions only) ---------- */
+/* home hero: thirty-two covers: four rows of six and two of four, the rows of four centred, on six columns */
+.hero-books.n32{grid-template-columns:repeat(6,1fr);gap:18px 8px;max-width:600px}
+.hero-books.n32 .hb:nth-child(25),.hero-books.n32 .hb:nth-child(29){grid-column:2}
+.hero-books.n32 .hb:nth-child(4n+1) .cover{transform:rotate(-2deg)}
+.hero-books.n32 .hb:nth-child(4n+2) .cover{transform:rotate(1.5deg) translateY(12px)}
+.hero-books.n32 .hb:nth-child(4n+3) .cover{transform:rotate(-1deg)}
+.hero-books.n32 .hb:nth-child(4n+4) .cover{transform:rotate(2deg) translateY(12px)}
+.hero-books.n32 .hb .hb-cap{margin-top:18px;font-size:.42rem;letter-spacing:.02em}
+.hero-books.n32 .hb:hover .cover{transform:translateY(-6px) rotate(0)}
+@media(min-width:760px){
+  .hero-books.n32 .hb-cap{font-size:.48rem}
+}
+/* the comparison table with thirty-two books: the table scrolls */
+.ftable.cols32{min-width:5570px}
+.ftable.cols32 tbody th{width:3.6%}
+@media(max-width:759px){
+  .ftable.cols32{min-width:6890px}
+  .ftable.cols32 tbody th{width:2.5%}
+}
