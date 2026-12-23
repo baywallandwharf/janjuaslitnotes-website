@@ -36,6 +36,8 @@
     <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-a-dolls-house.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-jane-eyre.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-the-great-gatsby.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-the-importance-of-being-earnest.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-oedipus-rex.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.janjuaslitnotes.com/books/general-prologue-study-guide/</loc>
@@ -290,6 +292,24 @@
     <lastmod>2026-12-22</lastmod>
   </url>
   <url>
+    <loc>https://www.janjuaslitnotes.com/books/the-importance-of-being-earnest-study-guide/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-the-importance-of-being-earnest.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.janjuaslitnotes.com/books/the-importance-of-being-earnest-study-guide/sample/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://www.janjuaslitnotes.com/books/oedipus-rex-study-guide/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-oedipus-rex.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.janjuaslitnotes.com/books/oedipus-rex-study-guide/sample/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
     <loc>https://www.janjuaslitnotes.com/free-samples/</loc>
     <lastmod>2026-12-22</lastmod>
     <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-general-prologue.jpg</image:loc></image:image>
@@ -320,6 +340,8 @@
     <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-a-dolls-house.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-jane-eyre.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-the-great-gatsby.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-the-importance-of-being-earnest.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-oedipus-rex.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.janjuaslitnotes.com/coming-next/</loc>
@@ -451,6 +473,14 @@
   </url>
   <url>
     <loc>https://www.janjuaslitnotes.com/downloads/the-great-gatsby-study-guide-free-sample.pdf</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://www.janjuaslitnotes.com/downloads/the-importance-of-being-earnest-study-guide-free-sample.pdf</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://www.janjuaslitnotes.com/downloads/oedipus-rex-study-guide-free-sample.pdf</loc>
     <lastmod>2026-12-22</lastmod>
   </url>
   <url>
@@ -679,6 +709,22 @@
   </url>
   <url>
     <loc>https://www.janjuaslitnotes.com/blog/american-dream-in-the-great-gatsby-model-essay/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://www.janjuaslitnotes.com/blog/oedipus-rex-quotes-explained/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://www.janjuaslitnotes.com/blog/oedipus-as-a-tragic-hero-model-essay/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://www.janjuaslitnotes.com/blog/the-importance-of-being-earnest-quotes-explained/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://www.janjuaslitnotes.com/blog/satire-in-the-importance-of-being-earnest-model-essay/</loc>
     <lastmod>2026-12-17</lastmod>
   </url>
 </urlset>

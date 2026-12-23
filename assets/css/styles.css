@@ -1749,3 +1749,46 @@ h1 .h1-main{display:block}
   .ftable.cols28{min-width:6050px}
   .ftable.cols28 tbody th{width:2.8%}
 }
+/* ---------- TWENTY-NINE BOOKS (The Importance of Being Earnest, Book 29; additions only) ---------- */
+/* home hero: twenty-nine covers: one row of five and four of six on twelve half-columns */
+.hero-books.n29{grid-template-columns:repeat(12,1fr);gap:18px 10px;max-width:600px}
+.hero-books.n29 .hb{grid-column:span 2}
+.hero-books.n29 .hb:nth-child(1){grid-column:2 / span 2}
+.hero-books.n29 .hb:nth-child(6){grid-column:1 / span 2}
+.hero-books.n29 .hb:nth-child(4n+1) .cover{transform:rotate(-2deg)}
+.hero-books.n29 .hb:nth-child(4n+2) .cover{transform:rotate(1.5deg) translateY(12px)}
+.hero-books.n29 .hb:nth-child(4n+3) .cover{transform:rotate(-1deg)}
+.hero-books.n29 .hb:nth-child(4n+4) .cover{transform:rotate(2deg) translateY(12px)}
+.hero-books.n29 .hb .hb-cap{margin-top:18px;font-size:.42rem;letter-spacing:.02em}
+.hero-books.n29 .hb:hover .cover{transform:translateY(-6px) rotate(0)}
+@media(min-width:760px){
+  .hero-books.n29 .hb-cap{font-size:.48rem}
+}
+/* the comparison table with twenty-nine books: the table scrolls */
+.ftable.cols29{min-width:5060px}
+.ftable.cols29 tbody th{width:3.9%}
+@media(max-width:759px){
+  .ftable.cols29{min-width:6260px}
+  .ftable.cols29 tbody th{width:2.7%}
+}
+
+/* ---------- THIRTY BOOKS (Oedipus Rex, Book 30; additions only) ---------- */
+/* home hero: thirty covers: five rows of six on twelve half-columns */
+.hero-books.n30{grid-template-columns:repeat(12,1fr);gap:18px 10px;max-width:600px}
+.hero-books.n30 .hb{grid-column:span 2}
+.hero-books.n30 .hb:nth-child(4n+1) .cover{transform:rotate(-2deg)}
+.hero-books.n30 .hb:nth-child(4n+2) .cover{transform:rotate(1.5deg) translateY(12px)}
+.hero-books.n30 .hb:nth-child(4n+3) .cover{transform:rotate(-1deg)}
+.hero-books.n30 .hb:nth-child(4n+4) .cover{transform:rotate(2deg) translateY(12px)}
+.hero-books.n30 .hb .hb-cap{margin-top:18px;font-size:.42rem;letter-spacing:.02em}
+.hero-books.n30 .hb:hover .cover{transform:translateY(-6px) rotate(0)}
+@media(min-width:760px){
+  .hero-books.n30 .hb-cap{font-size:.48rem}
+}
+/* the comparison table with thirty books: the table scrolls */
+.ftable.cols30{min-width:5230px}
+.ftable.cols30 tbody th{width:3.8%}
+@media(max-width:759px){
+  .ftable.cols30{min-width:6470px}
+  .ftable.cols30 tbody th{width:2.7%}
+}
