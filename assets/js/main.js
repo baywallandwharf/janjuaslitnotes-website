@@ -143,6 +143,14 @@ var AMAZON = {
   "hard-times": {                /* Hard Times: Exam Edition (coming soon on Amazon) */
     paperback: "",
     kindle:    ""
+  },
+  "twelfth-night": {             /* Twelfth Night: Exam Edition (coming soon on Amazon) */
+    paperback: "",
+    kindle:    ""
+  },
+  "merchant-of-venice": {        /* The Merchant of Venice: Exam Edition (coming soon on Amazon) */
+    paperback: "",
+    kindle:    ""
   }
 };
 /* ======================= end of AMAZON LINKS ============================ */

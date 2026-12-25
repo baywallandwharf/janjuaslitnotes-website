@@ -40,6 +40,8 @@
     <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-oedipus-rex.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-tess-of-the-durbervilles.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-hard-times.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-twelfth-night.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-merchant-of-venice.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.janjuaslitnotes.com/books/general-prologue-study-guide/</loc>
@@ -330,6 +332,24 @@
     <lastmod>2026-12-25</lastmod>
   </url>
   <url>
+    <loc>https://www.janjuaslitnotes.com/books/twelfth-night-study-guide/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-twelfth-night.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.janjuaslitnotes.com/books/twelfth-night-study-guide/sample/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://www.janjuaslitnotes.com/books/merchant-of-venice-study-guide/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-merchant-of-venice.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.janjuaslitnotes.com/books/merchant-of-venice-study-guide/sample/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
     <loc>https://www.janjuaslitnotes.com/free-samples/</loc>
     <lastmod>2026-12-25</lastmod>
     <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-general-prologue.jpg</image:loc></image:image>
@@ -364,6 +384,8 @@
     <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-oedipus-rex.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-tess-of-the-durbervilles.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-hard-times.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-twelfth-night.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-merchant-of-venice.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.janjuaslitnotes.com/coming-next/</loc>
@@ -511,6 +533,14 @@
   </url>
   <url>
     <loc>https://www.janjuaslitnotes.com/downloads/hard-times-study-guide-free-sample.pdf</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://www.janjuaslitnotes.com/downloads/twelfth-night-study-guide-free-sample.pdf</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://www.janjuaslitnotes.com/downloads/merchant-of-venice-study-guide-free-sample.pdf</loc>
     <lastmod>2026-12-25</lastmod>
   </url>
   <url>
@@ -763,6 +793,22 @@
   </url>
   <url>
     <loc>https://www.janjuaslitnotes.com/blog/education-in-hard-times-model-essay/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://www.janjuaslitnotes.com/blog/twelfth-night-quotes-explained/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://www.janjuaslitnotes.com/blog/malvolio-character-sketch-model-essay/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://www.janjuaslitnotes.com/blog/the-merchant-of-venice-quotes-explained/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://www.janjuaslitnotes.com/blog/shylock-character-sketch-model-essay/</loc>
     <lastmod>2026-12-17</lastmod>
   </url>
   <url>

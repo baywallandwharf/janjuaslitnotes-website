@@ -1835,3 +1835,47 @@ h1 .h1-main{display:block}
   .ftable.cols32{min-width:6890px}
   .ftable.cols32 tbody th{width:2.5%}
 }
+
+/* ---------- THIRTY-THREE BOOKS (Twelfth Night, Book 33; additions only) ---------- */
+/* home hero: thirty-three covers: rows of seven, six, seven, six and seven, the rows of six centred, on fourteen half-columns */
+.hero-books.n33{grid-template-columns:repeat(14,1fr);gap:18px 8px;max-width:640px}
+.hero-books.n33 .hb{grid-column:span 2}
+.hero-books.n33 .hb:nth-child(8),.hero-books.n33 .hb:nth-child(21){grid-column:2 / span 2}
+.hero-books.n33 .hb:nth-child(4n+1) .cover{transform:rotate(-2deg)}
+.hero-books.n33 .hb:nth-child(4n+2) .cover{transform:rotate(1.5deg) translateY(12px)}
+.hero-books.n33 .hb:nth-child(4n+3) .cover{transform:rotate(-1deg)}
+.hero-books.n33 .hb:nth-child(4n+4) .cover{transform:rotate(2deg) translateY(12px)}
+.hero-books.n33 .hb .hb-cap{margin-top:18px;font-size:.42rem;letter-spacing:.02em}
+.hero-books.n33 .hb:hover .cover{transform:translateY(-6px) rotate(0)}
+@media(min-width:760px){
+  .hero-books.n33 .hb-cap{font-size:.48rem}
+}
+/* the comparison table with thirty-three books: the table scrolls */
+.ftable.cols33{min-width:5740px}
+.ftable.cols33 tbody th{width:3.5%}
+@media(max-width:759px){
+  .ftable.cols33{min-width:7100px}
+  .ftable.cols33 tbody th{width:2.4%}
+}
+
+/* ---------- THIRTY-FOUR BOOKS (The Merchant of Venice, Book 34, with Twelfth Night; additions only) ---------- */
+/* home hero: thirty-four covers: four rows of seven and one of six, the row of six centred, on fourteen half-columns */
+.hero-books.n34{grid-template-columns:repeat(14,1fr);gap:18px 8px;max-width:640px}
+.hero-books.n34 .hb{grid-column:span 2}
+.hero-books.n34 .hb:nth-child(29){grid-column:2 / span 2}
+.hero-books.n34 .hb:nth-child(4n+1) .cover{transform:rotate(-2deg)}
+.hero-books.n34 .hb:nth-child(4n+2) .cover{transform:rotate(1.5deg) translateY(12px)}
+.hero-books.n34 .hb:nth-child(4n+3) .cover{transform:rotate(-1deg)}
+.hero-books.n34 .hb:nth-child(4n+4) .cover{transform:rotate(2deg) translateY(12px)}
+.hero-books.n34 .hb .hb-cap{margin-top:18px;font-size:.42rem;letter-spacing:.02em}
+.hero-books.n34 .hb:hover .cover{transform:translateY(-6px) rotate(0)}
+@media(min-width:760px){
+  .hero-books.n34 .hb-cap{font-size:.48rem}
+}
+/* the comparison table with thirty-four books: the table scrolls */
+.ftable.cols34{min-width:5910px}
+.ftable.cols34 tbody th{width:3.4%}
+@media(max-width:759px){
+  .ftable.cols34{min-width:7310px}
+  .ftable.cols34 tbody th{width:2.4%}
+}
