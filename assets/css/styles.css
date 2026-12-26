@@ -505,7 +505,7 @@
    Janjua's English Lit Notes — site styles
    Built on the house business-website-builder design system (same class
    names as its styles.css), re-skinned to the series brand:
-   ink navy, examiner red, paper cream; Gloock / Instrument Sans /
+   ink navy, examiner red, paper cream; Gloock / Source Sans 3 /
    Source Serif 4 / Source Sans 3.
    ========================================================================== */
 :root{
@@ -527,7 +527,7 @@
   --radius:14px; --radius-sm:10px;
   --max:1180px; --gutter:16px;
   --font-d:'Gloock',Georgia,'Times New Roman',serif;
-  --font-l:'Instrument Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --font-l:'Source Sans 3',system-ui,-apple-system,'Segoe UI',sans-serif;
   --font-b:'Source Serif 4',Georgia,'Times New Roman',serif;
   --font-ui:'Source Sans 3',system-ui,-apple-system,'Segoe UI',sans-serif;
   --head-h:68px;
@@ -1791,4 +1791,91 @@ h1 .h1-main{display:block}
 @media(max-width:759px){
   .ftable.cols30{min-width:6470px}
   .ftable.cols30 tbody th{width:2.7%}
+}
+
+/* ---------- THIRTY-ONE BOOKS (Tess of the d'Urbervilles, Book 31; additions only) ---------- */
+/* home hero: thirty-one covers: one row of seven and four of six, centred, on fourteen half-columns */
+.hero-books.n31{grid-template-columns:repeat(14,1fr);gap:18px 8px;max-width:640px}
+.hero-books.n31 .hb{grid-column:span 2}
+.hero-books.n31 .hb:nth-child(8),.hero-books.n31 .hb:nth-child(14),.hero-books.n31 .hb:nth-child(20),.hero-books.n31 .hb:nth-child(26){grid-column:2 / span 2}
+.hero-books.n31 .hb:nth-child(4n+1) .cover{transform:rotate(-2deg)}
+.hero-books.n31 .hb:nth-child(4n+2) .cover{transform:rotate(1.5deg) translateY(12px)}
+.hero-books.n31 .hb:nth-child(4n+3) .cover{transform:rotate(-1deg)}
+.hero-books.n31 .hb:nth-child(4n+4) .cover{transform:rotate(2deg) translateY(12px)}
+.hero-books.n31 .hb .hb-cap{margin-top:18px;font-size:.42rem;letter-spacing:.02em}
+.hero-books.n31 .hb:hover .cover{transform:translateY(-6px) rotate(0)}
+@media(min-width:760px){
+  .hero-books.n31 .hb-cap{font-size:.48rem}
+}
+/* the comparison table with thirty-one books: the table scrolls */
+.ftable.cols31{min-width:5400px}
+.ftable.cols31 tbody th{width:3.7%}
+@media(max-width:759px){
+  .ftable.cols31{min-width:6680px}
+  .ftable.cols31 tbody th{width:2.6%}
+}
+
+/* ---------- THIRTY-TWO BOOKS (Hard Times, Book 32; additions only) ---------- */
+/* home hero: thirty-two covers: four rows of six and two of four, the rows of four centred, on six columns */
+.hero-books.n32{grid-template-columns:repeat(6,1fr);gap:18px 8px;max-width:600px}
+.hero-books.n32 .hb:nth-child(25),.hero-books.n32 .hb:nth-child(29){grid-column:2}
+.hero-books.n32 .hb:nth-child(4n+1) .cover{transform:rotate(-2deg)}
+.hero-books.n32 .hb:nth-child(4n+2) .cover{transform:rotate(1.5deg) translateY(12px)}
+.hero-books.n32 .hb:nth-child(4n+3) .cover{transform:rotate(-1deg)}
+.hero-books.n32 .hb:nth-child(4n+4) .cover{transform:rotate(2deg) translateY(12px)}
+.hero-books.n32 .hb .hb-cap{margin-top:18px;font-size:.42rem;letter-spacing:.02em}
+.hero-books.n32 .hb:hover .cover{transform:translateY(-6px) rotate(0)}
+@media(min-width:760px){
+  .hero-books.n32 .hb-cap{font-size:.48rem}
+}
+/* the comparison table with thirty-two books: the table scrolls */
+.ftable.cols32{min-width:5570px}
+.ftable.cols32 tbody th{width:3.6%}
+@media(max-width:759px){
+  .ftable.cols32{min-width:6890px}
+  .ftable.cols32 tbody th{width:2.5%}
+}
+
+/* ---------- THIRTY-THREE BOOKS (Twelfth Night, Book 33; additions only) ---------- */
+/* home hero: thirty-three covers: rows of seven, six, seven, six and seven, the rows of six centred, on fourteen half-columns */
+.hero-books.n33{grid-template-columns:repeat(14,1fr);gap:18px 8px;max-width:640px}
+.hero-books.n33 .hb{grid-column:span 2}
+.hero-books.n33 .hb:nth-child(8),.hero-books.n33 .hb:nth-child(21){grid-column:2 / span 2}
+.hero-books.n33 .hb:nth-child(4n+1) .cover{transform:rotate(-2deg)}
+.hero-books.n33 .hb:nth-child(4n+2) .cover{transform:rotate(1.5deg) translateY(12px)}
+.hero-books.n33 .hb:nth-child(4n+3) .cover{transform:rotate(-1deg)}
+.hero-books.n33 .hb:nth-child(4n+4) .cover{transform:rotate(2deg) translateY(12px)}
+.hero-books.n33 .hb .hb-cap{margin-top:18px;font-size:.42rem;letter-spacing:.02em}
+.hero-books.n33 .hb:hover .cover{transform:translateY(-6px) rotate(0)}
+@media(min-width:760px){
+  .hero-books.n33 .hb-cap{font-size:.48rem}
+}
+/* the comparison table with thirty-three books: the table scrolls */
+.ftable.cols33{min-width:5740px}
+.ftable.cols33 tbody th{width:3.5%}
+@media(max-width:759px){
+  .ftable.cols33{min-width:7100px}
+  .ftable.cols33 tbody th{width:2.4%}
+}
+
+/* ---------- THIRTY-FOUR BOOKS (The Merchant of Venice, Book 34, with Twelfth Night; additions only) ---------- */
+/* home hero: thirty-four covers: four rows of seven and one of six, the row of six centred, on fourteen half-columns */
+.hero-books.n34{grid-template-columns:repeat(14,1fr);gap:18px 8px;max-width:640px}
+.hero-books.n34 .hb{grid-column:span 2}
+.hero-books.n34 .hb:nth-child(29){grid-column:2 / span 2}
+.hero-books.n34 .hb:nth-child(4n+1) .cover{transform:rotate(-2deg)}
+.hero-books.n34 .hb:nth-child(4n+2) .cover{transform:rotate(1.5deg) translateY(12px)}
+.hero-books.n34 .hb:nth-child(4n+3) .cover{transform:rotate(-1deg)}
+.hero-books.n34 .hb:nth-child(4n+4) .cover{transform:rotate(2deg) translateY(12px)}
+.hero-books.n34 .hb .hb-cap{margin-top:18px;font-size:.42rem;letter-spacing:.02em}
+.hero-books.n34 .hb:hover .cover{transform:translateY(-6px) rotate(0)}
+@media(min-width:760px){
+  .hero-books.n34 .hb-cap{font-size:.48rem}
+}
+/* the comparison table with thirty-four books: the table scrolls */
+.ftable.cols34{min-width:5910px}
+.ftable.cols34 tbody th{width:3.4%}
+@media(max-width:759px){
+  .ftable.cols34{min-width:7310px}
+  .ftable.cols34 tbody th{width:2.4%}
 }
