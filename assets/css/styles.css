@@ -1879,3 +1879,44 @@ h1 .h1-main{display:block}
   .ftable.cols34{min-width:7310px}
   .ftable.cols34 tbody th{width:2.4%}
 }
+
+/* ---------- THIRTY-FIVE BOOKS (Much Ado About Nothing, Book 35; additions only) ---------- */
+/* home hero: thirty-five covers: five full rows of seven, on fourteen half-columns */
+.hero-books.n35{grid-template-columns:repeat(14,1fr);gap:18px 8px;max-width:640px}
+.hero-books.n35 .hb{grid-column:span 2}
+.hero-books.n35 .hb:nth-child(4n+1) .cover{transform:rotate(-2deg)}
+.hero-books.n35 .hb:nth-child(4n+2) .cover{transform:rotate(1.5deg) translateY(12px)}
+.hero-books.n35 .hb:nth-child(4n+3) .cover{transform:rotate(-1deg)}
+.hero-books.n35 .hb:nth-child(4n+4) .cover{transform:rotate(2deg) translateY(12px)}
+.hero-books.n35 .hb .hb-cap{margin-top:18px;font-size:.42rem;letter-spacing:.02em}
+.hero-books.n35 .hb:hover .cover{transform:translateY(-6px) rotate(0)}
+@media(min-width:760px){
+  .hero-books.n35 .hb-cap{font-size:.48rem}
+}
+/* the comparison table with thirty-five books: the table scrolls */
+.ftable.cols35{min-width:6080px}
+.ftable.cols35 tbody th{width:3.3%}
+@media(max-width:759px){
+  .ftable.cols35{min-width:7520px}
+  .ftable.cols35 tbody th{width:2.3%}
+}
+
+/* ---------- THIRTY-SIX BOOKS (Pygmalion, Book 36, with Much Ado About Nothing; additions only) ---------- */
+/* home hero: thirty-six covers: six rows of six */
+.hero-books.n36{grid-template-columns:repeat(6,1fr);gap:18px 8px;max-width:600px}
+.hero-books.n36 .hb:nth-child(4n+1) .cover{transform:rotate(-2deg)}
+.hero-books.n36 .hb:nth-child(4n+2) .cover{transform:rotate(1.5deg) translateY(12px)}
+.hero-books.n36 .hb:nth-child(4n+3) .cover{transform:rotate(-1deg)}
+.hero-books.n36 .hb:nth-child(4n+4) .cover{transform:rotate(2deg) translateY(12px)}
+.hero-books.n36 .hb .hb-cap{margin-top:18px;font-size:.42rem;letter-spacing:.02em}
+.hero-books.n36 .hb:hover .cover{transform:translateY(-6px) rotate(0)}
+@media(min-width:760px){
+  .hero-books.n36 .hb-cap{font-size:.48rem}
+}
+/* the comparison table with thirty-six books: the table scrolls */
+.ftable.cols36{min-width:6250px}
+.ftable.cols36 tbody th{width:3.2%}
+@media(max-width:759px){
+  .ftable.cols36{min-width:7730px}
+  .ftable.cols36 tbody th{width:2.2%}
+}

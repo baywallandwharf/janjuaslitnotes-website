@@ -151,6 +151,14 @@ var AMAZON = {
   "merchant-of-venice": {        /* The Merchant of Venice: Exam Edition (coming soon on Amazon) */
     paperback: "",
     kindle:    ""
+  },
+  "much-ado-about-nothing": {    /* Much Ado About Nothing: Exam Edition (coming soon on Amazon) */
+    paperback: "",
+    kindle:    ""
+  },
+  "pygmalion": {                 /* Pygmalion: Exam Edition (coming soon on Amazon) */
+    paperback: "",
+    kindle:    ""
   }
 };
 /* ======================= end of AMAZON LINKS ============================ */
