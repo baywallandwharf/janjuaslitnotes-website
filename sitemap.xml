@@ -44,6 +44,8 @@
     <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-merchant-of-venice.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-much-ado-about-nothing.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-pygmalion.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-wordsworth.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-dracula.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.janjuaslitnotes.com/books/general-prologue-study-guide/</loc>
@@ -370,6 +372,24 @@
     <lastmod>2026-12-28</lastmod>
   </url>
   <url>
+    <loc>https://www.janjuaslitnotes.com/books/william-wordsworth-selected-poems-study-guide/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-wordsworth.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.janjuaslitnotes.com/books/william-wordsworth-selected-poems-study-guide/sample/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://www.janjuaslitnotes.com/books/dracula-study-guide/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-dracula.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.janjuaslitnotes.com/books/dracula-study-guide/sample/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
     <loc>https://www.janjuaslitnotes.com/free-samples/</loc>
     <lastmod>2026-12-28</lastmod>
     <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-general-prologue.jpg</image:loc></image:image>
@@ -408,6 +428,8 @@
     <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-merchant-of-venice.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-much-ado-about-nothing.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-pygmalion.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-wordsworth.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.janjuaslitnotes.com/assets/img/cover-dracula.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.janjuaslitnotes.com/coming-next/</loc>
@@ -571,6 +593,14 @@
   </url>
   <url>
     <loc>https://www.janjuaslitnotes.com/downloads/pygmalion-study-guide-free-sample.pdf</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://www.janjuaslitnotes.com/downloads/william-wordsworth-selected-poems-study-guide-free-sample.pdf</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://www.janjuaslitnotes.com/downloads/dracula-study-guide-free-sample.pdf</loc>
     <lastmod>2026-12-28</lastmod>
   </url>
   <url>
@@ -863,6 +893,22 @@
   </url>
   <url>
     <loc>https://www.janjuaslitnotes.com/blog/eliza-transformation-in-pygmalion-model-essay/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://www.janjuaslitnotes.com/blog/wordsworth-quotes-explained/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://www.janjuaslitnotes.com/blog/wordsworth-poet-of-nature-model-essay/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://www.janjuaslitnotes.com/blog/dracula-quotes-explained/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://www.janjuaslitnotes.com/blog/mina-harker-character-sketch-model-essay/</loc>
     <lastmod>2026-12-17</lastmod>
   </url>
 </urlset>

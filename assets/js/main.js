@@ -159,6 +159,14 @@ var AMAZON = {
   "pygmalion": {                 /* Pygmalion: Exam Edition (coming soon on Amazon) */
     paperback: "",
     kindle:    ""
+  },
+  "wordsworth": {                /* William Wordsworth, Selected Poems: Exam Edition (coming soon on Amazon) */
+    paperback: "",
+    kindle:    ""
+  },
+  "dracula": {                   /* Dracula: Exam Edition (coming soon on Amazon) */
+    paperback: "",
+    kindle:    ""
   }
 };
 /* ======================= end of AMAZON LINKS ============================ */
