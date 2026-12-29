@@ -1962,3 +1962,16 @@ h1 .h1-main{display:block}
   .ftable.cols40{min-width:8590px}
   .ftable.cols40 tbody th{width:2%}
 }
+
+/* the way to the Buy button (website/tools/buy_route.py) */
+.buy .br-note{margin:14px 0 0}
+.br-band .buy{display:grid;gap:12px}
+.br-band .buy p.small{margin:0;font-size:1.05rem;color:var(--ink)}
+.br-list{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px 24px}
+@media (max-width:979px){
+  .bhero{padding-top:calc(var(--head-h) + 18px)}
+  .bhero-grid{gap:18px}
+  .bhero .stage{padding:14px;order:2}
+  .bhero .stage .cover{max-width:150px}
+  .bhero .buy{margin-top:14px}
+}
