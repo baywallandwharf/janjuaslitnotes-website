@@ -151,7 +151,7 @@ Status: Sixteen of the forty are on Amazon now as Kindle ebooks; the rest are co
 - [Corrections](https://www.janjuaslitnotes.com/corrections/): every confirmed error is listed here and fixed in the next printing. First editions: no corrections yet.
 - [About Qaisar Iqbal Janjua](https://www.janjuaslitnotes.com/about/): he has written notes for literature students for many years and is relaunching his series as Janjua's English Lit Notes, one book at a time, each rebuilt from the original text.
 - [Contact](https://www.janjuaslitnotes.com/contact/): qaisar@janjuaslitnotes.com
-- [Privacy and legal notices](https://www.janjuaslitnotes.com/privacy/): no cookies, analytics or tracking; an email is used only for what the sender asked; copyright, public-domain texts, critics' quotations and AI use (AI tools were used in preparing the books, and every quotation, line number, fact and answer was then checked).
+- [Privacy and legal notices](https://www.janjuaslitnotes.com/privacy/): no cookies or advertising, visits counted without cookies; an email is used only for what the sender asked; copyright, public-domain texts, critics' quotations and AI use (AI tools were used in preparing the books, and every quotation, line number, fact and answer was then checked).
 
 ## Optional
 
