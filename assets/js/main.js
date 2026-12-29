@@ -311,3 +311,13 @@ var AMAZON = {
     if (sel) sel.value = a.getAttribute("data-report");
   });
 })();
+
+/* Visit counter (GoatCounter): sets no cookies. Runs only on the live site, never on a local copy. */
+(function () {
+  if (!/(^|\.)janjuaslitnotes\.com$/.test(location.hostname)) return;
+  var s = document.createElement("script");
+  s.async = true;
+  s.src = "https://gc.zgo.at/count.js";
+  s.setAttribute("data-goatcounter", "https://janjuaslitnotes.goatcounter.com/count");
+  document.head.appendChild(s);
+})();
