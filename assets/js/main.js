@@ -167,6 +167,14 @@ var AMAZON = {
   "dracula": {                   /* Dracula: Exam Edition (coming soon on Amazon) */
     paperback: "",
     kindle:    ""
+  },
+  "the-sign-of-four": {          /* The Sign of Four: Exam Edition (coming soon on Amazon) */
+    paperback: "",
+    kindle:    ""
+  },
+  "a-midsummer-nights-dream": {  /* A Midsummer Night's Dream: Exam Edition (coming soon on Amazon) */
+    paperback: "",
+    kindle:    ""
   }
 };
 /* ======================= end of AMAZON LINKS ============================ */

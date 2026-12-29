@@ -1941,3 +1941,24 @@ h1 .h1-main{display:block}
   .ftable.cols38{min-width:8160px}
   .ftable.cols38 tbody th{width:2.1%}
 }
+
+/* ---------- FORTY BOOKS (The Sign of Four, Book 39, and A Midsummer Night's Dream, Book 40; additions only) ---------- */
+/* home hero: forty covers: five full rows of eight on a wide screen, eight full rows of five on a phone */
+.hero-books.n40{grid-template-columns:repeat(5,1fr);gap:18px 8px;max-width:600px}
+.hero-books.n40 .hb:nth-child(4n+1) .cover{transform:rotate(-2deg)}
+.hero-books.n40 .hb:nth-child(4n+2) .cover{transform:rotate(1.5deg) translateY(12px)}
+.hero-books.n40 .hb:nth-child(4n+3) .cover{transform:rotate(-1deg)}
+.hero-books.n40 .hb:nth-child(4n+4) .cover{transform:rotate(2deg) translateY(12px)}
+.hero-books.n40 .hb .hb-cap{margin-top:18px;font-size:.42rem;letter-spacing:.02em}
+.hero-books.n40 .hb:hover .cover{transform:translateY(-6px) rotate(0)}
+@media(min-width:760px){
+  .hero-books.n40{grid-template-columns:repeat(8,1fr);max-width:680px}
+  .hero-books.n40 .hb-cap{font-size:.42rem}
+}
+/* the comparison table with forty books: the table scrolls */
+.ftable.cols40{min-width:6950px}
+.ftable.cols40 tbody th{width:2.9%}
+@media(max-width:759px){
+  .ftable.cols40{min-width:8590px}
+  .ftable.cols40 tbody th{width:2%}
+}
